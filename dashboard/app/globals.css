@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --surface-canvas: #f8f9fa;
+  --surface-panel: #ffffff;
+  --surface-subtle: #f4f4f5;
+  --border-subtle: #e4e4e7;
+  --border-strong: #d4d4d8;
+  --text-primary: #18181b;
+  --text-secondary: #71717a;
+  --accent-primary: #18181b;
+}
+
+body {
+  background-color: var(--surface-canvas);
+  color: var(--text-primary);
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  caret-color: var(--accent-primary);
+}
+
+::selection {
+  background-color: #18181b;
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 2px solid #18181b;
+  outline-offset: 2px;
+}
+
+input[type="range"] {
+  accent-color: #18181b;
+  cursor: pointer;
+}
