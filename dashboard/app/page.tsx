@@ -1,6 +1,7 @@
 "use client";
 
 import { ActionTabs } from "@/components/ActionTabs";
+import BmkgWeatherCard from "@/components/BmkgWeatherCard";
 import { ConnectionBar } from "@/components/ConnectionBar";
 import { EnergyCard } from "@/components/EnergyCard";
 import { SensorCards } from "@/components/SensorCards";
@@ -44,6 +45,9 @@ export default function HomePage() {
           <EnergyCard data={data} />
         </div>
       </div>
+
+      {/* Bagian Tengah: API Eksternal Prakiraan Cuaca Resmi BMKG */}
+      <BmkgWeatherCard />
 
       {/* Bagian Bawah: Panel Aksi Ringkas dengan Tab */}
       <ActionTabs
